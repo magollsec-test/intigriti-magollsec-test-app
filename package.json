@@ -1,0 +1,10 @@
+{
+  "name": "intigriti-magollsec-test-app",
+  "version": "1.0.0",
+  "description": "Test application owned by Intigriti researcher magollsec for Aikido access-control testing",
+  "main": "index.js",
+  "dependencies": {
+    "lodash": "4.17.15",
+    "express": "4.16.0"
+  }
+}
